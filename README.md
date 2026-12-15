@@ -44,3 +44,11 @@ Packages are published from the SpenTek OS build repo with `./publish-updates.sh
 commits them to `x86_64/` and pushes. Don't change `x86_64/` by hand: the script checks every
 signature before pushing and keeps the previous versions one more round, so machines with a
 slightly older package list can still download what it lists.
+
+## Upgrading an older SpenTek OS
+
+Installs from before SpenTek Welcome's "SpenTek OS upgrade available" banner can catch up in one go
+(connects to these updates if needed, updates everything, then adds new SpenTek apps, services and the rescue menu):
+
+    curl -fsSLo /tmp/spentek-upgrade.sh https://raw.githubusercontent.com/spen1995/SpenTek-OS-Updates/main/upgrade.sh
+    sudo bash /tmp/spentek-upgrade.sh
