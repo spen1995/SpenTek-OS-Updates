@@ -18,6 +18,8 @@ spenjarvis-1.2.15-9-x86_64.pkg.tar.zst
 spenjarvis-1.2.15-9-x86_64.pkg.tar.zst.sig
 spentek-ananicy-rules-r2765.a781d2c5-1-any.pkg.tar.zst
 spentek-ananicy-rules-r2765.a781d2c5-1-any.pkg.tar.zst.sig
+spentek-apfs-0.3.22.r45-1-x86_64.pkg.tar.zst
+spentek-apfs-0.3.22.r45-1-x86_64.pkg.tar.zst.sig
 spentek-bots-26.12-4-any.pkg.tar.zst
 spentek-bots-26.12-4-any.pkg.tar.zst.sig
 spentek-branding-26.12-1-any.pkg.tar.zst
@@ -38,8 +40,8 @@ spentek-pi-2.0.2-3-x86_64.pkg.tar.zst
 spentek-pi-2.0.2-3-x86_64.pkg.tar.zst.sig
 spentek-plymouth-theme-26.12-2-any.pkg.tar.zst
 spentek-plymouth-theme-26.12-2-any.pkg.tar.zst.sig
-spentek-system-26.12-36-any.pkg.tar.zst
-spentek-system-26.12-36-any.pkg.tar.zst.sig
+spentek-system-26.12-37-any.pkg.tar.zst
+spentek-system-26.12-37-any.pkg.tar.zst.sig
 spentek-tech-26.12-24-any.pkg.tar.zst
 spentek-tech-26.12-24-any.pkg.tar.zst.sig
 spentek-theme-26.12-6-any.pkg.tar.zst
